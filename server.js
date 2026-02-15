@@ -9,9 +9,9 @@ const app = express();
 
 app.use(
   cors({
-    origin: process.env.ORIGIN,
-    credentials: true,
+    origin: "https://webauthn-attendance-frontend-rynd.vercel.app", // allow your frontend
     methods: ["GET", "POST", "PUT", "DELETE"],
+    credentials: true, // if you use cookies/auth headers
   }),
 );
 
